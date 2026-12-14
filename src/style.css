@@ -86,3 +86,5 @@ button.ghost { background: transparent; color: var(--accent); border: 1px solid 
   overflow: auto;
 }
 .log a { color: var(--accent); }
+.back { font-size: 13px; color: var(--accent); text-decoration: none; justify-self: start; }
+.back:hover { text-decoration: underline; }
